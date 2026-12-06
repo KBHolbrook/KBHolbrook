@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katie Holbrook | Communications Director</title>
+<meta name="description" content="Katie Holbrook is Director of Communications at Salem Automation in Winston-Salem, NC. Former mechanical engineer and technical writer who makes technical ideas easy to understand.">
+<meta property="og:title" content="Katie Holbrook | Communications Director">
+<meta property="og:description" content="An engineer's precision and a marketer's creativity, applied to communications.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2326343F'/%3E%3Crect x='6' y='22' width='20' height='4' fill='%23F5B800'/%3E%3Ctext x='16' y='20' font-family='Georgia,serif' font-weight='700' font-size='18' text-anchor='middle' fill='%23F7F8F6'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F8F6;
+  --slate:#26343F;
+  --steel:#5A6874;
+  --rule:#D3DADF;
+  --signal:#F5B800;
+  --sans:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--slate);
+  font-family:var(--serif);font-size:1.2rem;line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration-color:var(--signal);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{background:var(--signal);text-decoration-color:transparent}
+:focus-visible{outline:3px solid var(--slate);outline-offset:3px;border-radius:2px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+
+/* top bar */
+header.bar{border-bottom:1px solid var(--rule)}
+header.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1rem;padding-bottom:1rem;flex-wrap:wrap}
+.mark{font-family:var(--sans);font-weight:800;font-size:1.1rem;text-decoration:none;letter-spacing:-.01em}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.5rem;flex-wrap:wrap;font-family:var(--sans);font-size:1rem}
+nav a{text-decoration:none;padding:.25rem 0;border-bottom:2px solid transparent}
+nav a:hover{background:none;border-bottom-color:var(--signal)}
+
+/* hero */
+.hero{padding:clamp(2.5rem,7vw,5.5rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.ask{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--steel);margin:0 0 .5rem;max-width:30rem}
+.answer{
+  font-family:var(--sans);font-weight:800;margin:0;line-height:.88;
+  font-size:clamp(5.5rem,24vw,17rem);letter-spacing:-.045em;
+}
+.answer span{position:relative;display:inline-block;z-index:0;padding-right:.04em}
+.answer span::after{
+  content:"";position:absolute;left:-.02em;right:0;bottom:.06em;height:.2em;
+  background:var(--signal);z-index:-1;transform-origin:left;
+  animation:sweep .9s .35s cubic-bezier(.2,.7,.2,1) both;
+}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:2rem 4rem;margin-top:clamp(2rem,5vw,3.5rem);align-items:start}
+.intro h1{font-family:var(--sans);font-weight:600;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15;letter-spacing:-.02em;margin:0}
+.intro h1 small{display:block;font-weight:400;font-size:1rem;color:var(--steel);letter-spacing:0;margin-top:.6rem}
+.intro p{margin:0;max-width:34rem}
+
+/* sections */
+section{border-top:1px solid var(--rule);padding:clamp(2.5rem,6vw,4.5rem) 0}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:1.5rem 4rem}
+h2{font-family:var(--sans);font-weight:800;font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.025em;line-height:1.1;margin:0}
+h3{font-family:var(--sans);font-weight:600;font-size:1.2rem;letter-spacing:-.01em;line-height:1.25;margin:0}
+.prose p{margin:0 0 1.1rem;max-width:36rem}
+.prose p:last-child{margin-bottom:0}
+
+/* path timeline */
+.path{list-style:none;margin:0;padding:0}
+.path li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:0 1.5rem;padding:0 0 2.2rem 1.5rem;position:relative;border-left:2px solid var(--rule);margin-left:.4rem}
+.path li:last-child{padding-bottom:0}
+.path li::before{content:"";position:absolute;left:-.55rem;top:.45rem;width:.9rem;height:.9rem;background:var(--paper);border:2px solid var(--slate);border-radius:50%}
+.path li.now::before{background:var(--signal);border-color:var(--slate)}
+.when{font-family:var(--sans);font-size:.95rem;color:var(--steel);padding-top:.2rem;line-height:1.4}
+.org{font-family:var(--sans);font-size:1rem;color:var(--steel);margin:.15rem 0 .6rem}
+.path p{margin:0 0 .7rem;max-width:34rem;font-size:1.1rem;line-height:1.6}
+.path p:last-child{margin-bottom:0}
+
+/* expertise */
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem 2.5rem}
+.groups ul{list-style:none;margin:.7rem 0 0;padding:0;font-size:1.1rem;line-height:1.5}
+.groups li{padding:.35rem 0;border-top:1px solid var(--rule)}
+.tools{margin-top:2.5rem;padding-top:1.5rem;border-top:2px solid var(--slate)}
+.tools p{margin:.6rem 0 0;max-width:42rem;font-size:1.1rem}
+
+/* credentials */
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem 2.5rem}
+.creds p{margin:.4rem 0 0;font-size:1.1rem;line-height:1.5}
+.creds .sub{color:var(--steel)}
+
+
+/* reading shelf */
+.reading{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2rem 3.5rem;align-items:end}
+.shelf{display:flex;align-items:flex-end;gap:.35rem;padding:0 1.2rem;border-bottom:.7rem solid var(--slate);min-height:13rem}
+.spine{
+  writing-mode:vertical-rl;display:flex;align-items:center;justify-content:space-between;
+  width:3.8rem;padding:1rem 0;border-radius:3px 3px 0 0;
+  background:var(--bg);color:var(--fg);height:var(--h);
+  font-family:var(--sans);font-weight:600;font-size:.95rem;line-height:1;letter-spacing:-.005em;
+  box-shadow:inset .3rem 0 0 rgba(255,255,255,.14),inset -.15rem 0 0 rgba(0,0,0,.14);
+  transition:transform .2s ease;
+}
+.spine:hover{transform:translateY(-.5rem)}
+.spine i{display:block;width:1.2rem;height:.18rem;background:currentColor;opacity:.55;writing-mode:horizontal-tb}
+.books{list-style:none;margin:0;padding:0}
+.books li{padding:.9rem 0;border-top:1px solid var(--rule)}
+.books li:first-child{padding-top:0;border-top:0}
+.books .t{font-family:var(--sans);font-weight:600;font-size:1.2rem;letter-spacing:-.01em;line-height:1.25;margin:0}
+.books .a{margin:.15rem 0 0;color:var(--steel);font-size:1.1rem}
+
+/* contact */
+.contact h2{font-size:clamp(2.2rem,6vw,4rem)}
+.contact .lead{margin:1rem 0 1.6rem;max-width:30rem}
+.contact ul{list-style:none;margin:0;padding:0;font-family:var(--sans);font-size:1.25rem;font-weight:600}
+.contact li{padding:.35rem 0}
+footer{border-top:1px solid var(--rule);padding:1.5rem 0 2.5rem;font-family:var(--sans);font-size:.95rem;color:var(--steel)}
+
+@media (max-width:760px){
+  .intro,.cols{grid-template-columns:1fr}
+  .reading{grid-template-columns:1fr}
+  .shelf{justify-self:start}
+  .path li{grid-template-columns:1fr;gap:.2rem}
+  .when{order:-1;padding-top:0}
+  body{font-size:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .answer span::after{animation:none}
+}
+@media print{header.bar nav{display:none}.answer span::after{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top">Katie Holbrook</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#path">Career path</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <p class="ask">A NASA engineer once asked me what I wanted to do someday. I said:</p>
+      <p class="answer" aria-hidden="true"><span>Write.</span></p>
+      <div class="intro">
+        <h1>Katie Holbrook
+          <small>Director of Communications, Salem Automation<br>Winston-Salem, North Carolina</small>
+        </h1>
+        <p>I turn technical work into clear communication, and communication into business results. I started as a mechanical engineer, spent a decade writing technical documentation, and now lead communications strategy for an industrial automation company.</p>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap cols">
+      <h2>About</h2>
+      <div class="prose">
+        <p>Years ago I tagged along with my dad, a software engineer, to a tech expo. At one exhibit, a NASA engineer asked me what I wanted to do someday. "Write," I said, without hesitating.</p>
+        <p>My path to that answer was not a straight line. In college I gravitated toward mechanical engineering. After graduation I found I loved being part of technical developments and watching technology come to life, but I didn't want to be the one engineering it. I found my place in communication, creating content that makes technical concepts accessible.</p>
+        <p>Lately I've widened that work from explaining technical content to driving business impact. I'm a problem solver with an engineer's precision and a marketer's creativity. I notice what others miss, improve processes that aren't working, and show up with real commitment.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="path">
+    <div class="wrap cols">
+      <h2>Career path</h2>
+      <ol class="path">
+        <li class="now">
+          <div class="when">March 2025 to present</div>
+          <div>
+            <h3>Director of Communications</h3>
+            <div class="org">Salem Automation, Winston-Salem, NC</div>
+            <p>I lead internal messaging, external brand positioning, and stakeholder engagement across multiple channels. I work closely with executive leadership at Salem Automation and its parent company, ITSA, so communications stay tied to business goals.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">September 2024 to March 2025</div>
+          <div>
+            <h3>Senior Technical Writer</h3>
+            <div class="org">Salem Automation</div>
+            <p>As the company's first technical writer, I built the documentation process from scratch while supporting sales, software, and automation engineering projects, from online platform documentation to plans, guides, and instructional content.</p>
+            <p>I also created a standard documentation template and a numbering and control system that made the growing library of technical content consistent and traceable.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">December 2014 to September 2024</div>
+          <div>
+            <h3>Technical Writer I, Technical Writer II, Senior Technical Writer</h3>
+            <div class="org">ATI Industrial Automation, a Novanta company, Apex, NC</div>
+            <p>Over nearly ten years I supported all four of ATI's main product lines: publishing hardware and software manuals, peer-reviewing documentation, and leading how-to video production with the marketing team, from planning through filming and editing.</p>
+            <p>I wrote the team's style guide, pioneered single-source authoring, created technical illustrations in SolidWorks and Adobe Creative Suite, mentored teammates, and took on website support as the team's scope grew. I was also appointed to a leadership role in rolling out Scrum across the engineering department.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">April 2012 to November 2014</div>
+          <div>
+            <h3>Environmental Health and Safety Engineer; Manufacturing Engineer</h3>
+            <div class="org">Eaton, Roxboro, NC</div>
+            <p>I led cost-saving and first-pass-yield improvements through design projects and equipment installation. I then moved into environmental health and safety, developing policies and programs for site compliance and a stronger safety culture. When the site's EHS managers left, I stepped in as interim manager.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">June 2009 to April 2012</div>
+          <div>
+            <h3>Mechanical Engineer</h3>
+            <div class="org">Naval Air Systems Command (NAVAIR), Cherry Point, NC</div>
+            <p>My first role applying my engineering degree. Through a rotational program with mentors, I designed repair tooling, performed structural analysis, and supported aircraft sustainment across multiple systems.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap cols">
+      <h2>Skills</h2>
+      <div>
+        <div class="groups">
+          <div>
+            <h3>Communications</h3>
+            <ul>
+              <li>Strategic communications</li>
+              <li>Content management</li>
+              <li>Digital marketing and content</li>
+              <li>Stakeholder engagement</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Technical content</h3>
+            <ul>
+              <li>Hardware and software manuals</li>
+              <li>Single-source authoring</li>
+              <li>Style guides and standards</li>
+              <li>How-to video production</li>
+              <li>Technical illustration</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Engineering and operations</h3>
+            <ul>
+              <li>Process optimization</li>
+              <li>Quality assurance</li>
+              <li>Regulatory compliance</li>
+              <li>Project tracking and prioritization</li>
+              <li>Team leadership and mentoring</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tools">
+          <h3>Tools</h3>
+          <p>Adobe Creative Suite, FrameMaker, SolidWorks, Visio, Azure DevOps Boards, Microsoft 365, Salesforce, ZoomInfo, HTML, XML. Lean Six Sigma (White and Yellow Belt).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <div class="wrap cols">
+      <h2>Credentials</h2>
+      <div class="creds">
+        <div>
+          <h3>Education</h3>
+          <p>B.S., Mechanical Engineering, cum laude<br><span class="sub">North Carolina State University</span></p>
+        </div>
+        <div>
+          <h3>Certifications</h3>
+          <p>Certified Professional Technical Communicator (CPTC) Foundation<br><span class="sub">APMG International</span></p>
+          <p>Kellogg Accelerated Marketing Leadership Program<br><span class="sub">Northwestern University, January 2026</span></p>
+        </div>
+        <div>
+          <h3>Memberships</h3>
+          <p>Society for Technical Communication<br>National Safety Council</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reading">
+    <div class="wrap cols">
+      <h2>What I'm reading now</h2>
+      <div class="reading">
+        <div class="shelf" aria-hidden="true">
+          <!-- One .spine per book. Change --bg, --fg and --h (height) to restyle. -->
+          <div class="spine" style="--bg:#26343F;--fg:#F7F8F6;--h:14rem"><span>Harry Potter and the Goblet of Fire</span><i></i></div>
+          <div class="spine" style="--bg:#F5B800;--fg:#26343F;--h:13rem"><span>Obviously Awesome</span><i></i></div>
+        </div>
+        <ul class="books">
+          <!-- Add or remove a book here, and a matching .spine on the shelf. -->
+          <li><p class="t">Harry Potter and the Goblet of Fire</p><p class="a">J.K. Rowling</p></li>
+          <li><p class="t">Obviously Awesome</p><p class="a">April Dunford</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap cols">
+      <h2>Let's talk</h2>
+      <div>
+        <p class="lead">I'm glad to hear about communications, technical content, and automation work. The best way to reach me is email or LinkedIn.</p>
+        <ul>
+          <li><a href="mailto:kbholbrook1@gmail.com">kbholbrook1@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/katiebholbrook" rel="noopener">linkedin.com/in/katiebholbrook</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="y">2026</span> Katie Holbrook</div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
